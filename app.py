@@ -301,7 +301,7 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/health":
                 self._send(json.dumps({"ok": True, "agent": "Payday Elf"}),
                            "application/json")
-            elif path == "/":
+            elif path in ("/", "/api/rate", "/api/check"):
                 mode = ("live connector" if os.environ.get(
                     "GITHUB_CONNECTOR_GATEWAY_URL") else "demo")
                 self._send(render(state, mode))
