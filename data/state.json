@@ -1,0 +1,168 @@
+{
+  "agent": "Payday Elf",
+  "owner_story": "600L student, Enugu. Crust #1 contributor. 13 accepted, 0 paid. Rent expired.",
+  "rent_ngn": 300000,
+  "fees_ngn": 276600,
+  "sol_price_ngn": 90000,
+  "slots": [
+    {
+      "id": "crust-108-t1",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "In review",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "SVMN-B03",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "CQ-01",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "CL-01",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "BTC-R3",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "BOT-04",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "BOT-05",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "LIB-04",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "BOT-06",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "CV-GP-02",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "CV-GP-03",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "CV-GP-05",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    },
+    {
+      "id": "PO-AUTH-01",
+      "amount_sol": 0.25,
+      "status": "accepted_unpaid",
+      "claim": "not submitted",
+      "last_maintainer_at": "2026-12-31T11:08:18.698504+00:00"
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-31T11:08:18.698504+00:00",
+      "kind": "seed",
+      "text": "13 slots accepted. 0 paid. Elf awakens."
+    },
+    {
+      "at": "2026-12-31T11:08:19.681231+00:00",
+      "kind": "claim",
+      "text": "DEMO MODE (fictional): Maintainer: claim reported In review; patience appreciated."
+    },
+    {
+      "at": "2027-01-01T15:08:04.962969+00:00",
+      "kind": "note",
+      "text": "DEMO MODE (fictional): Maintainer: we look forward to discussing a distinct next review."
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: BTC-R3 inert header representation round-trip evidence open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: BOT-06: Crust Bot typed-data learning guide and offline examples (0.25 SOL) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: CV-GP-03: Offline mock qualification dashboard accessibility (#1123) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: PO-AUTH-01: authenticated SOL/USD receiver provenance review (#1200) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: [Crust Client bounty] CL-01: Independent P0 client replay (0.25 SOL) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: [SVM Notes bounty] SVMN-B03: Portable checked arithmetic (0.25 SOL) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: Activate creasylol for CV-GP-02 closed"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: [Bounty] PO-AUTH-01: Authenticated receiver provenance review (0.25 SOL equivalent) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: [Bounty] STK-02: Synthetic stake lifecycle reference model (0.25 SOL) open"
+    },
+    {
+      "at": "2027-01-01T15:10:39.546636+00:00",
+      "kind": "note",
+      "text": "GitHub via connector: [Percolator-Lean \u00d7 Crust bounty] PL-10: InsuranceModule deposit floor rounding defensive patch (0.25 SOL) open"
+    }
+  ],
+  "nudges": []
+}
